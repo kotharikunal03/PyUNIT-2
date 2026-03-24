@@ -1,0 +1,14 @@
+class Vehicle:
+    def move(self):
+        pass
+
+class Car(Vehicle):
+    def move(self):
+        print("Driving on the road")
+
+class Bicycle(Vehicle):
+    def move(self):
+        print("Pedaling on the road")
+
+for v in [Car(), Bicycle()]:
+    v.move()
